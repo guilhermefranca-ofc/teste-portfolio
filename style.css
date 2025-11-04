@@ -1,0 +1,114 @@
+body{
+    background: black;
+    background: linear-gradient(90deg, black 0%, #23078a 50%);
+}
+
+.nav_bar{
+    margin-left: 40%;
+    word-spacing: 40px;
+}
+
+.home{
+    font-size: 25px;
+    text-decoration: none;
+    color: white;
+}
+
+.habilit{
+    font-size: 25px;
+    text-decoration: none;
+    color: white;
+}
+
+.contatos{
+    font-size: 25px;
+    text-decoration: none;
+    color: white;
+}
+
+h1,p,h2,h3{
+    color: #027FE9;
+}
+
+.titulo{
+    margin-top: 150px;
+    margin-left: auto;
+    margin-right: -200px;
+}
+
+.about_me{
+    font-size: large;
+    margin-top: 200px;
+    margin-left: -35px;
+}
+
+#cont{
+    display: flex;
+}
+
+.me{
+    
+    margin-top: 60px;
+    margin-left: auto;
+    margin-right: 10%;
+    width: 400px;
+    border-radius: 10%;
+}
+
+.habi{
+    margin-top: 90px;
+    margin-left: 30px;
+
+}
+
+.conta{
+    margin-top: 90px;
+    margin-left: 30px;
+}
+
+.p,.h,.c,.j,.m{
+    width: 100px;
+    margin-left: auto;
+    margin-right: auto; 
+}
+
+#hab{
+
+    margin-left: auto;
+    margin-right: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+
+    
+}
+
+.f{
+    text-decoration: none;
+    color: white;
+}
+
+.i{
+    text-decoration: none;
+    color: white;
+}
+
+.Face{
+    background:  #027FE9;
+    border-radius: 20px;
+    border: none;
+    padding: 5px;
+    width: 100px; 
+}
+
+.Insta{
+    background:  #027FE9;
+    border-radius: 20px;
+    border: none;
+    padding: 5px;
+    width: 100px; 
+}
+
+#contact{
+    margin-left: 40px;
+    margin-bottom: 20px;
+}
